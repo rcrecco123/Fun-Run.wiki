@@ -5,7 +5,7 @@ Welcome to the Fun-Run wiki!
 
 * **Title:** Fun Run
 * **Background and Overview:**
-* I would like to make a JavaScript platformer, as I am a huge fan of the old super mario games.
+** I would like to make a JavaScript platformer, as I am a huge fan of the old super mario games.
 * Player will control a character that automatically moves from left side of the map to the right till reaching the end of the map, while avoiding obstacles.
 * **Functionality and MVP Features:**
 * * Player controls with keyboard - up, down, left, right, or a,s,d,f to control (possibly space to jump)
